@@ -9,7 +9,7 @@
 
 ## 소개
 
-<strong>CyberTissue</strong>는 숨은 노출을 찾는 사이버 위협 인텔리전스 검색 시스템(**Cyber** **T**hreat **I**ntelligence **S**earch **S**ystem for **U**nseen **E**xposure)입니다. 여러 공개 정보에서 사이버 위협 관련 정보를 **검색하고, 수집하고, 가시화**하는 개인 연구 프로젝트입니다.
+<strong>CyberTissue</strong>는 숨은 노출을 찾는 사이버 위협 인텔리전스 검색 시스템(**Cyber** **T**hreat **I**ntelligence **S**earch **S**ystem for **U**nseen **E**xposure)입니다. 여러 공개 정보에서 사이버 위협 정보를 **검색하고, 수집하고, 가시화**하는 개인 연구 프로젝트입니다.
 
 또한 CyberTissue는 이름에서와 같이 아래 세 가지 주제를 함께 다룹니다.
 
