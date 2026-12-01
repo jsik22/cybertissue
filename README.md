@@ -25,7 +25,7 @@
 
 CyberTissue로 살펴본 사건 정리는 노트 사이트에 올립니다.
 
-**https://jsik22.github.io/cybertissue-notes/**
+**https://cybertissue.ai/**
 
 ## 주요 특징
 
