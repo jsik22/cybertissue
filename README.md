@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: light)" srcset="assets/ctissue-light.png">
-    <img src="assets/ctissue.png" alt="CyberTissue — Cyber Threat Intelligence Search System for Unseen Exposure" width="600">
+    <source media="(prefers-color-scheme: light)" srcset="assets/brand/readme-light.svg">
+    <img src="assets/brand/readme-dark.svg" alt="CyberTissue — Cyber Threat Intelligence Search System for Unseen Exposure" width="480">
   </picture>
 </p>
 
