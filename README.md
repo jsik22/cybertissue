@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: light)" srcset="assets/brand/readme-light.svg">
-    <img src="assets/brand/readme-dark.svg" alt="CyberTissue — Cyber Threat Intelligence Search System for Unseen Exposure" width="480">
+    <img src="assets/brand/readme-dark.svg" alt="CyberTissue — Cyber Threat Intelligence Search System for Unseen Evidence" width="480">
   </picture>
 </p>
 
@@ -9,7 +9,7 @@
 
 ## 소개
 
-<strong>CyberTissue</strong>는 숨은 노출을 찾는 사이버 위협 인텔리전스 검색 시스템(**Cyber** **T**hreat **I**ntelligence **S**earch **S**ystem for **U**nseen **E**xposure)으로 여러 공개 정보에서 사이버 위협 정보를 **검색하고, 수집하고, 가시화**하는 개인 연구 프로젝트입니다.
+<strong>CyberTissue</strong>는 숨은 증거를 찾는 사이버 위협 인텔리전스 검색 시스템(**Cyber** **T**hreat **I**ntelligence **S**earch **S**ystem for **U**nseen **E**vidence)으로 여러 공개 정보에서 사이버 위협 정보를 **검색하고, 수집하고, 가시화**하는 개인 연구 프로젝트입니다.
 
 또한 CyberTissue는 이름에서와 같이 아래 세 가지 주제를 함께 다룹니다.
 
@@ -72,5 +72,5 @@ CyberTissue는 **공개 정보 검색과 허용된 읽기 전용 조회**를 지
 
 ---
 
-<p align="center"><sub>CyberTissue · Cyber Threat Intelligence Search System for Unseen Exposure</sub></p>
+<p align="center"><sub>CyberTissue · Cyber Threat Intelligence Search System for Unseen Evidence</sub></p>
 <p align="center"><sub>로고의 글자는 Inter(SIL Open Font License 1.1, © The Inter Project Authors)의 윤곽선입니다.</sub></p>
